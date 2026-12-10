@@ -334,3 +334,7 @@ The agent factory creates specialist digital agents from source-backed work unit
 - [Runtime benchmark cases and metrics](benchmarks/)
 
 The current core runtime profile (LangGraph + Hugging Face smolagents) has been installed in GitHub Actions from immutable commit pins and passed framework import and LangGraph graph-execution smoke tests. This verifies package installation and basic orchestration only; it does not establish production readiness, sandbox isolation, semantic quality, or integration with WANGA-X/LNL/Wix. See the [runtime CI workflow](.github/workflows/agent-runtime-catalog.yml).
+
+## Semantic 180 — logic-book and Place-term update (2026-12-10)
+
+[Logic-book, three source-depths, and Place case — session update](docs/SEMANTIC_180_LOGIC_BOOK_AND_PLACE_TERM_UPDATE_2026-12-10.md) — records the role of *Milaot ha-Higayon*, the separate *Moreh Nevukhim* and Abulafian source-depths, the source-bounded Place test case, epistemic/retinal architecture boundaries, and unverified properties. Documentation only; no runtime or FEK change.
