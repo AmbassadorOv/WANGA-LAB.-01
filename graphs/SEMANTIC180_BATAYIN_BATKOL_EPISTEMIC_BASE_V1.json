@@ -1,0 +1,36 @@
+{
+  "graph_id":"semantic180-batayin-batkol-epistemic-base-v1",
+  "graph_status":"SOURCE_DERIVED_ARCHITECTURE_NOT_PROVEN_RUNTIME",
+  "source_documents":[
+    {"id":"src-batayin-batkol-persona-architecture-2026-12-10","file":"BatAyin-BatKol-Persona-Architecture.md","date":"2026-12-10"},
+    {"id":"src-epistemic-layer-full-diagram-2026-12-10","file":"Epistemic-Layer-Full-Diagram.md","date":"2026-12-10"}
+  ],
+  "nodes":[
+    {"id":"left-eye-logical-form","label":"Left Eye — Logical Form","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"right-eye-epistemic-material","label":"Right Eye — Epistemic Material (Heikhal)","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"chiasm-hard-veto","label":"Chiasm / Hard Veto Bridge","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"bat-ayin-core","label":"Bat Ayin core mechanism","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"bat-kol-authority","label":"Bat Kol authority / what is heard","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"question-answer-cycle","label":"Questions and answers","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"variable-relational-layer","label":"Variable Relational Layer","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"gate-pass","label":"PASS","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"gate-lock","label":"LOCK","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"gate-abstain","label":"ABSTAIN","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"heikhal-three-essences","label":"Three named essences (Body / Nefesh / Sechel)","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"heikhal-structure","label":"Heikhal: Roof / Four Winds / Floor / Walls","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"three-language-depths","label":"Three Language Depths","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"aperture-range","label":"Aperture range 0.0–1.0","claim_type":"ARCHITECTURE_ASSERTION","evidence_status":"SOURCE_VERIFIED_AS_DOCUMENT_CONTENT","primary_source_verified":false},
+    {"id":"primary-bat-ayin-text","label":"Underlying Bat Ayin primary text","claim_type":"UNKNOWN","evidence_status":"UNCHECKED","primary_source_verified":false}
+  ],
+  "edges":[
+    {"id":"e1","source":"left-eye-logical-form","target":"chiasm-hard-veto","type":"DOCUMENTED_ARCHITECTURE_FLOW","source_id":"src-batayin-batkol-persona-architecture-2026-12-10","epistemic_status":"ARCHITECTURE_ASSERTION"},
+    {"id":"e2","source":"right-eye-epistemic-material","target":"chiasm-hard-veto","type":"DOCUMENTED_ARCHITECTURE_FLOW","source_id":"src-batayin-batkol-persona-architecture-2026-12-10","epistemic_status":"ARCHITECTURE_ASSERTION"},
+    {"id":"e3","source":"chiasm-hard-veto","target":"bat-ayin-core","type":"DOCUMENTED_ARCHITECTURE_FLOW","source_id":"src-batayin-batkol-persona-architecture-2026-12-10","epistemic_status":"ARCHITECTURE_ASSERTION"},
+    {"id":"e4","source":"bat-ayin-core","target":"bat-kol-authority","type":"DOCUMENTED_RUNTIME_SEQUENCE","source_id":"src-epistemic-layer-full-diagram-2026-12-10","epistemic_status":"ARCHITECTURE_ASSERTION"},
+    {"id":"e5","source":"bat-kol-authority","target":"question-answer-cycle","type":"DOCUMENTED_RUNTIME_SEQUENCE","source_id":"src-batayin-batkol-persona-architecture-2026-12-10","epistemic_status":"ARCHITECTURE_ASSERTION"},
+    {"id":"e6","source":"question-answer-cycle","target":"variable-relational-layer","type":"DOCUMENTED_RUNTIME_SEQUENCE","source_id":"src-batayin-batkol-persona-architecture-2026-12-10","epistemic_status":"ARCHITECTURE_ASSERTION"},
+    {"id":"e7","source":"heikhal-three-essences","target":"gate-lock","type":"DOCUMENTED_CONTROL_RULE","source_id":"src-epistemic-layer-full-diagram-2026-12-10","epistemic_status":"ARCHITECTURE_ASSERTION"}
+  ],
+  "prohibited_inferences":["No name-similarity inference.","Graph proximity is not evidence.","Document-flow edges are not semantic relations.","Architecture assertions are not proof of primary-source interpretation.","This graph does not prove runtime implementation or testing."],
+  "open_blockers":["Primary Bat Ayin source, edition, and exact locator not supplied.","Canonical 175-term list and 14 gate definitions not verified.","Runtime implementation and tests not demonstrated.","PASS/LOCK/ABSTAIN precedence and reset conditions unspecified.","Differences between variable relation lists unresolved."]
+}
